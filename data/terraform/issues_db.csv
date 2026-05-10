@@ -1,0 +1,85 @@
+id,type,title,severity
+AVD-AWS-0028,Terraform Security Check,aws_instance should activate session tokens for Instance Metadata Service.,HIGH
+AVD-AWS-0131,Terraform Security Check,Instance with unencrypted block device.,HIGH
+AVD-AWS-0080,Terraform Security Check,RDS encryption has not been enabled at a DB Instance level.,HIGH
+aws-vpc-no-public-egress-sgr,Terraform Security Check,A security group rule should not allow unrestricted egress to any IP address.,CRITICAL
+AVD-AWS-0180,Terraform Security Check,RDS Publicly Accessible,HIGH
+AVD-AWS-0086,Terraform Security Check,S3 Access block should block public ACL,HIGH
+AVD-AWS-0087,Terraform Security Check,S3 Access block should block public policy,HIGH
+AVD-AWS-0088,Terraform Security Check,Unencrypted S3 bucket.,HIGH
+AVD-AWS-0091,Terraform Security Check,S3 Access Block should Ignore Public ACL,HIGH
+AVD-AWS-0093,Terraform Security Check,S3 Access block should restrict public bucket to limit access,HIGH
+AVD-AWS-0132,Terraform Security Check,S3 encryption should use Customer Managed Keys,HIGH
+aws-vpc-no-public-ingress-sgr,Terraform Security Check,Instances in a subnet should not receive a public IP address by default.,HIGH
+AVD-AWS-0092,Terraform Security Check,S3 Buckets not publicly accessible through ACL.,HIGH
+AVD-AWS-0107,Terraform Security Check,Security groups should not allow unrestricted ingress to SSH or RDP from any IP address.,HIGH
+AVD-AWS-0067,Terraform Security Check,Ensure that lambda function permission has a source arn specified,CRITICAL
+AVD-GIT-0001,Terraform Security Check,GitHub repository shouldn't be public.,CRITICAL
+AVD-GIT-0003,Terraform Security Check,GitHub repository has vulnerability alerts disabled.,HIGH
+AVD-GCP-0048,Terraform Security Check,Legacy metadata endpoints enabled.,HIGH
+AVD-GCP-0057,Terraform Security Check,Node metadata value disables metadata concealment.,HIGH
+AVD-GCP-0061,Terraform Security Check,Master authorized networks should be configured on GKE clusters,HIGH
+AVD-GCP-0031,Terraform Security Check,Instances should not have public IP addresses,HIGH
+AVD-AWS-0037,Terraform Security Check,EFS Encryption has not been enabled,HIGH
+AVD-GCP-0001,Terraform Security Check,Ensure that Cloud Storage bucket is not anonymously or publicly accessible.,HIGH
+AVD-GCP-0010,Terraform Security Check,Default network should not be created at project level,HIGH
+aws-vpc-no-default-vpc,Terraform Security Check,AWS best practice to not use the default VPC for workflows,HIGH
+aws-ebs-enable-volume-encryption,Terraform Security Check,EBS volumes must be encrypted,HIGH
+aws-autoscaling-enable-at-rest-encryption,Terraform Security Check,Launch configuration with unencrypted block device.,HIGH
+aws-autoscaling-enforce-http-token-imds,Terraform Security Check,aws_instance should activate session tokens for Instance Metadata Service.,HIGH
+AVD-AWS-0096,Terraform Security Check,Unencrypted SQS queue.,HIGH
+AVD-AWS-0030,Terraform Security Check,ECR repository has image scans disabled.,HIGH
+AVD-AWS-0031,Terraform Security Check,ECR images tags shouldn't be mutable.,HIGH
+AVD-DIG-0004,Terraform Security Check,"SSH Keys are the preferred way to connect to your droplet, no keys are supplied",HIGH
+AVD-AWS-0053,Terraform Security Check,Load balancer is exposed to the internet.,HIGH
+AVD-DIG-0002,Terraform Security Check,The load balancer forwarding rule is using an insecure protocol as an entrypoint,CRITICAL
+AVD-AWS-0032,Terraform Security Check,ECR repository policy must block public access,HIGH
+AVD-GCP-0027,Terraform Security Check,A firewall rule should not allow unrestricted ingress from any IP address.,CRITICAL
+AVD-AWS-0064,Terraform Security Check,Kinesis stream is unencrypted.,HIGH
+AVD-AWS-0005,Terraform Security Check,API Gateway domain name uses outdated SSL/TLS protocols.,HIGH
+AVD-AWS-0095,Terraform Security Check,Unencrypted SNS topic.,HIGH
+AVD-AZU-0041,Terraform Security Check,Ensure AKS has an API Server Authorized IP Ranges enabled,CRITICAL
+AVD-AZU-0042,Terraform Security Check,Ensure RBAC is enabled on AKS clusters,HIGH
+AVD-AZU-0043,Terraform Security Check,Ensure AKS cluster has Network Policy configured,HIGH
+AVD-AWS-0345,Terraform Security Check,Disallow unrestricted S3 IAM Policies,HIGH
+AVD-AZU-0013,Terraform Security Check,Key vault should have the network acl block specified,CRITICAL
+AVD-DIG-0008,Terraform Security Check,Kubernetes clusters should be auto-upgraded to ensure that they always contain the latest security patches.,CRITICAL
+AVD-AWS-0079,Terraform Security Check,There is no encryption specified or encryption is disabled on the RDS Cluster.,HIGH
+AVD-AZU-0047,Terraform Security Check,A security group rule should not allow unrestricted ingress from any IP address.,CRITICAL
+AVD-AZU-0050,Terraform Security Check,Security group should not allow unrestricted ingress to SSH port from any IP address.,CRITICAL
+AVD-AWS-0011,Terraform Security Check,CloudFront distribution does not have a WAF in front.,HIGH
+AVD-AWS-0012,Terraform Security Check,CloudFront distribution allows unencrypted (HTTP) communications.,CRITICAL
+AVD-AWS-0013,Terraform Security Check,CloudFront distribution uses outdated SSL/TLS protocols.,HIGH
+AVD-GCP-0044,Terraform Security Check,Instances should not use the default service account,CRITICAL
+AVD-GIT-0004,Terraform Security Check,GitHub branch protection does not require signed commits.,HIGH
+AVD-AZU-0039,Terraform Security Check,Password authentication should be disabled on Azure virtual machines,HIGH
+AVD-GCP-0015,Terraform Security Check,SSL connections to a SQL database instance should be enforced.,HIGH
+AVD-GCP-0017,Terraform Security Check,Ensure that Cloud SQL Database Instances are not publicly exposed,HIGH
+AVD-AZU-0004,Terraform Security Check,Ensure the Function App can only be accessed via HTTPS. The default is false.,CRITICAL
+AVD-AZU-0008,Terraform Security Check,Storage accounts should be configured to only accept transfers that are over secure connections,HIGH
+AVD-GCP-0064,Terraform Security Check,Legacy client authentication methods utilized.,HIGH
+AVD-DIG-0001,Terraform Security Check,A firewall rule should not allow unrestricted ingress from any IP address.,CRITICAL
+AVD-DIG-0003,Terraform Security Check,A firewall rule should not allow unrestricted egress to any IP address.,CRITICAL
+AVD-AZU-0048,Terraform Security Check,A security group should not allow unrestricted ingress to the RDP port from any IP address.,CRITICAL
+AVD-AWS-0039,Terraform Security Check,EKS should have the encryption of secrets enabled,HIGH
+AVD-AWS-0040,Terraform Security Check,EKS Clusters should have the public access disabled,CRITICAL
+AVD-AWS-0041,Terraform Security Check,EKS cluster should not have open CIDR range for public access,CRITICAL
+AVD-AZU-0007,Terraform Security Check,Storage containers in blob storage mode should not have public access,HIGH
+AVD-AWS-0052,Terraform Security Check,Load balancers should drop invalid headers,HIGH
+AVD-AZU-0035,Terraform Security Check,"Data Factory should have public access disabled, the default is enabled.",CRITICAL
+AVD-AWS-0016,Terraform Security Check,Cloudtrail log validation should be enabled to prevent tampering of log data,HIGH
+AVD-AZU-0038,Terraform Security Check,Enable disk encryption on managed disk,HIGH
+AVD-AWS-0045,Terraform Security Check,Elasticache Replication Group stores unencrypted data at-rest.,HIGH
+AVD-AWS-0051,Terraform Security Check,Elasticache Replication Group uses unencrypted traffic.,HIGH
+AVD-AZU-0010,Terraform Security Check,Trusted Microsoft Services should have bypass access to Storage accounts,HIGH
+AVD-AWS-0006,Terraform Security Check,"Athena databases and workgroup configurations are created unencrypted at rest by default, they should be encrypted",HIGH
+AVD-AZU-0012,Terraform Security Check,The default action on Storage account network rules should be set to deny,CRITICAL
+AVD-AWS-0015,Terraform Security Check,CloudTrail should use Customer managed keys to encrypt the logs,HIGH
+AVD-AWS-0161,Terraform Security Check,The S3 Bucket backing Cloudtrail should be private,CRITICAL
+AVD-AZU-0051,Terraform Security Check,A security rule should not allow unrestricted egress to any IP address.,CRITICAL
+AVD-AWS-0021,Terraform Security Check,DocumentDB storage must be encrypted,HIGH
+AVD-GCP-0043,Terraform Security Check,Instances should not have IP forwarding enabled,HIGH
+AVD-AWS-0054,Terraform Security Check,Use of plain HTTP.,CRITICAL
+AVD-AWS-0084,Terraform Security Check,Redshift clusters should use at rest encryption,HIGH
+AVD-AWS-0136,Terraform Security Check,SNS topic not encrypted with CMK.,HIGH
+AVD-AWS-0047,Terraform Security Check,An outdated SSL policy is in use by a load balancer.,CRITICAL

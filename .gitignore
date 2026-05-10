@@ -1,0 +1,21 @@
+# Source materials, not for publishing
+*.pdf
+details.txt
+
+# Review artifacts
+publication_review_report.html
+
+# Local temp files from notebook extraction
+_clean_*.txt
+_extracted_*.txt
+
+# Push script (keeps the token-handling logic out of the public repo)
+push_to_github.sh
+
+# Standard ignores
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.log
